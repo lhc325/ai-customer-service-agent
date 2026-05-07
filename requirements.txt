@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+openai
+langchain
+langchain-openai
+redis
+pydantic
+sqlalchemy
+pymysql
+chromadb
+faiss-cpu
+python-dotenv
+httpx
+celery
+rabbitmq
